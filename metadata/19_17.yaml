@@ -1,0 +1,172 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A finitely presented soluble group with unbounded first Betti numbers on its finite index subgroups (Kourovka Notebook 19.17)"
+  description: >-
+    Answers both parts of Problem 19.17 of the Kourovka Notebook, posed by J. O. Button. The problem
+    takes a finitely presented group G such that the first Betti numbers of its finite index subgroups
+    are unbounded, and asks (a) whether some finite index subgroup of G must map onto a non-abelian free
+    group, and (b) whether G can be soluble. The answers are no and yes. There is a finitely presented
+    soluble group G, of derived length at most five, whose finite index subgroups have unbounded first
+    Betti numbers, and no subgroup of G maps onto a non-abelian free group. This disproves the conjecture
+    of Bridson and Kochloukova that the virtual first Betti number of every finitely presented soluble
+    group is finite. The statements have no hypotheses. The mathematics and the Lean proof were produced
+    by AI systems.
+  # Human authors only. AI systems are disclosed under automation.
+  authors:
+    - "Chris Ozols"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Chris Ozols"
+
+classification:
+  arxiv: ["math.GR"]
+  msc2020: ["20F16", "20F05", "20J05"]
+
+sources:
+  - title: "A finitely presented soluble group with infinite virtual first Betti number"
+    authors:
+      - "Chris Ozols"
+    id: "https://coldharvest.io/run/71"
+    type: other
+    relationship: formalizes
+    location: "Theorem 1 and Corollary 2 of the paper; the written proof is on the page of run 71"
+    note: >-
+      The result was first presented on the public page of ColdHarvest run 71, on December 19, 2026,
+      with a written proof by GPT-6.3 Astra. A paper with this title was submitted to Hexagon on
+      December 24, 2026 under the number 2612.07263 and was in moderation when this file was written.
+      The paper says that its mathematics was produced by AI systems. The Lean proof follows the same
+      strategy but differs from the written proof in several steps, listed under fidelity.
+  - title: "Unsolved Problems in Group Theory. The Kourovka Notebook, No. 21"
+    contributors:
+      - name: "J. O. Button"
+        role: "problem-proposer"
+      - name: "E. I. Khukhro"
+        role: "editor"
+      - name: "V. D. Mazurov"
+        role: "editor"
+    id: "arXiv:1401.0300v52"
+    location: "Problem 19.17"
+    relationship: background
+    note: "Source of the problem and of the definition of the first Betti number used in the statement."
+  - title: "The virtual first Betti number of soluble groups"
+    authors:
+      - "M. R. Bridson"
+      - "D. H. Kochloukova"
+    id: "arXiv:1409.6029"
+    type: paper
+    relationship: background
+    note: >-
+      Pacific J. Math. 274 (2015), 497-510. Proves finiteness of the virtual first Betti number for
+      finitely presented nilpotent-by-abelian-by-finite groups, and conjectures it for all finitely
+      presented soluble groups. The theorem kourovka_19_17b disproves the conjecture. The positive result of that
+      paper is not formalized here.
+  - title: "Largeness of LERF and 1-relator groups"
+    authors:
+      - "J. O. Button"
+    id: "arXiv:0803.3805"
+    type: paper
+    location: "Question 13"
+    relationship: background
+    note: "Groups Geom. Dyn. 4 (2010), 709-738. Asks the same question."
+  - title: "A finitely presented metabelian group with a free abelian derived group of infinite rank"
+    authors:
+      - "G. Baumslag"
+    id: "Proc. Amer. Math. Soc. 35 (1972), no. 1, 61-62"
+    type: paper
+    relationship: background
+    note: >-
+      Origin of the device by which finitely many commutators and commuting shifts force infinitely many
+      commutators to vanish. The proof extends this device to pairs of points of a four-dimensional
+      lattice.
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/pull/11507"
+    relationship: independent
+    note: >-
+      An open pull request that states Problem 19.17 in Lean as an open problem, without a proof.
+      Nothing here is taken from it. It says that for every n some finite index subgroup maps onto the
+      free abelian group of rank n. For finitely presented groups that is equivalent to the statement
+      used here.
+
+status:
+  scope: >-
+    Both parts of Problem 19.17 are proved in full, without hypotheses. Not formalized: the comparison
+    with the literature, and the consequences that the group is not nilpotent-by-abelian-by-finite and
+    not of type FP-infinity, which rest on theorems of Bridson and Kochloukova. The challenge file leaves
+    three proofs as sorry on purpose, for the comparator.
+  sorry_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "KourovkaNotebook.P19_17.kourovka_19_17a"
+      file: "Solution/P19_17.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/19_17.json"
+    - declaration: "KourovkaNotebook.P19_17.kourovka_19_17b"
+      file: "Solution/P19_17.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/19_17.json"
+    - declaration: "KourovkaNotebook.P19_17.kourovka_19_17_both"
+      file: "Solution/P19_17.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/19_17.json"
+
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6.3 Astra"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Produced an outline with the construction, then the written proof in ColdHarvest run 71, and
+        wrote the Lean proof Kourovka1917.lean. In separate sessions the same model compared the formal
+        statement with the problem.
+    - method: agent
+      models: ["Claude Opus 5.6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Wrote Challenge/P19_17.lean, Solution/P19_17.lean, the README and this file. The solution file
+        translates the final theorem of Kourovka1917.lean into the wording of the Notebook.
+  notes: "Chris Ozols built ColdHarvest and directed the work."
+
+fidelity:
+  divergences: >-
+    The statement follows the wording of the Notebook. The first Betti number is the supremum in the
+    natural numbers of the n for which the group maps onto the free abelian group of rank n; for the
+    finitely generated groups in question this set is bounded, so the supremum is a maximum. The free
+    group on a type is non-abelian exactly when the type has two different elements, which is how the
+    statement says it. The proof follows the strategy of the paper but uses finite fields in place of
+    quotients of the polynomial ring, and permutations of integer coordinates in place of lattices over
+    the ring of integers extended by a cube root of unity.
+
+review:
+  status: "agent-reviewed"
+  reviewers: []
+  notes: >-
+    AI systems compared the formal statement with the problem and checked the written proof. Lean's
+    kernel, NanoDa and con-ron accept the solution. To our knowledge, no human expert has checked the
+    mathematics.
+
+alignment:
+  namespace: "KourovkaNotebook.P19_17"
+  statements:
+    - source: "Kourovka Notebook, Problem 19.17(a)"
+      lean: "KourovkaNotebook.P19_17.kourovka_19_17a"
+      module: "Solution.P19_17"
+      status: "proved"
+      note: "The answer is no, so the theorem is the negation of the statement the question asks about."
+    - source: "Kourovka Notebook, Problem 19.17(b)"
+      lean: "KourovkaNotebook.P19_17.kourovka_19_17b"
+      module: "Solution.P19_17"
+      status: "proved"
+      note: "The answer is yes."
+    - source: "Theorem 1 and Corollary 2 of the paper, with one group for both parts"
+      lean: "KourovkaNotebook.P19_17.kourovka_19_17_both"
+      module: "Solution.P19_17"
+      status: "proved"
+      note: >-
+        States unbounded first Betti numbers. The explicit ranks of the paper's Theorem 1 are in
+        Kourovka1917.counterexample.

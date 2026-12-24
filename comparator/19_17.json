@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge.P19_17",
+  "solution_module": "Solution.P19_17",
+  "theorem_names": [
+    "KourovkaNotebook.P19_17.kourovka_19_17a",
+    "KourovkaNotebook.P19_17.kourovka_19_17b",
+    "KourovkaNotebook.P19_17.kourovka_19_17_both"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
