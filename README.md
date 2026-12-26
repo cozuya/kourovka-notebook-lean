@@ -137,7 +137,7 @@ scripts/check.sh 21.128
 ```
 
 This builds the folder and prints the axioms of its main theorem. The Lean files in the folders are the ones that
-the check on the run page accepted, byte for byte.
+the check on the run page accepted, byte for byte, except that the long file of 11.18 is split into three.
 
 ## Who did what
 

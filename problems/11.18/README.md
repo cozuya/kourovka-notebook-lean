@@ -9,6 +9,7 @@
 - **Result of the check:** Passed, Lean-checked; statement review: Proves more than asked. This is the wording on the page of [ColdHarvest run 47](https://coldharvest.io/run/47), from the check of 2026-12-18.
 - **Main theorem:** `Kourovka1118.finite_iff_and_trivial` in [Kourovka1118.lean](Kourovka1118.lean). [Verification.lean](Verification.lean) states it again.
 - **Versions:** Lean 4.35.0 and Mathlib commit `56a00585`.
+- **Split file:** the file that the check accepted has 19,690 lines. Here it is split into [Part1.lean](Kourovka1118/Part1.lean), [Part2.lean](Kourovka1118/Part2.lean) and [Kourovka1118.lean](Kourovka1118.lean). Only the file headers and the list of modules in `lakefile.toml` differ.
 
 From the paper (theorem and section numbers are those of the paper):
 
