@@ -1,8 +1,8 @@
 # Kourovka Notebook 16.21: Every noncentral matrix in SLₙ(F) is a product of n matrices similar to a given noncentral matrix
 
-**Problem.** Given a non-central matrix $\alpha \in SL_n(F)$ over a field $F$ for $n>2$, is it true that every non-central matrix in $SL_n(F)$ is a product of $n$ matrices, each similar to $\alpha$?
+**Problem.** Given a non-central matrix $`\alpha \in SL_n(F)`$ over a field $`F`$ for $`n>2`$, is it true that every non-central matrix in $`SL_n(F)`$ is a product of $`n`$ matrices, each similar to $`\alpha`$?
 
-**Answer.** Yes, for every field $F$ and every $n>2$.
+**Answer.** Yes, for every field $`F`$ and every $`n>2`$.
 
 ## What Lean checks
 
@@ -19,7 +19,7 @@ lake build
 
 ## Earlier work
 
-**Earlier public answer:** A. Lev [[1]](#references) for fields with at least four elements, J. Cooke [[2, Propositions 5.3 and 5.4]](#references) for the field with two elements and, using a theorem of F. Knüppel and K. Nielsen, for the field with three elements if $n\ne4$, and A. Henriksson [[3]](#references) for the last case. Date of the earlier source: 1996; November 30 and December 4, 2026.
+**Earlier public answer:** A. Lev [[1]](#references) for fields with at least four elements, J. Cooke [[2, Propositions 5.3 and 5.4]](#references) for the field with two elements and, using a theorem of F. Knüppel and K. Nielsen, for the field with three elements if $`n\ne4`$, and A. Henriksson [[3]](#references) for the last case. Date of the earlier source: 1996; November 30 and December 4, 2026.
 
 ## Sources
 
@@ -32,6 +32,6 @@ AI systems found the mathematics and wrote the Lean proof. Chris Ozols built Col
 
 ## References
 
-1. A. Lev, *The covering number of the group $\mathrm{PSL}_n(F)$*, J. Algebra **182** (1996), no. 1, 60–84.
+1. A. Lev, “The covering number of the group $`\mathrm{PSL}_n(F)`$”, J. Algebra **182** (1996), no. 1, 60–84.
 2. J. Cooke, *Conjugation diameters and covering numbers within the general linear family over arbitrary fields. I. Special linear diameter and determinant fibres*, [arXiv:2611.41032](https://arxiv.org/abs/2611.41032), 2026.
-3. A. Henriksson, *Products of $n$ similar matrices in $SL_n(F)$: the case $SL_4(F_3)$ and Kourovka Problem 16.21*, 2026, <https://zenodo.org/records/24847589>.
+3. A. Henriksson, “Products of $`n`$ similar matrices in $`SL_n(F)`$: the case $`SL_4(F_3)`$ and Kourovka Problem 16.21”, 2026, <https://zenodo.org/records/24847589>.

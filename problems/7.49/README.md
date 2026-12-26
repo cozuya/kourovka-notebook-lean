@@ -1,8 +1,8 @@
 # Kourovka Notebook 7.49: A finitely generated group with an infinite minimal normal elementary abelian subgroup of subexponential growth
 
-**Problem.** Let $G$ be a finitely generated group, and $N$ a minimal normal subgroup of $G$ which is an elementary abelian $p$-group. Is it true that either $N$ is finite or the growth function for the elements of $N$ with respect to a finite generating set of $G$ is bounded below by an exponential function?
+**Problem.** Let $`G`$ be a finitely generated group, and $`N`$ a minimal normal subgroup of $`G`$ which is an elementary abelian $`p`$-group. Is it true that either $`N`$ is finite or the growth function for the elements of $`N`$ with respect to a finite generating set of $`G`$ is bounded below by an exponential function?
 
-**Answer.** No, for every prime $p$. The example is $G=F^{(X)}\rtimes\Gamma$ with $N=V^{(X)}$. Here $\Gamma$ is the first Grigorchuk group, $X$ is the orbit of a ray, $V$ is the additive group of the field with $p^2$ elements, and $F$ is the semidirect product of $V$ with the multiplicative group of that field.
+**Answer.** No, for every prime $`p`$. The example is $`G=F^{(X)}\rtimes\Gamma`$ with $`N=V^{(X)}`$. Here $`\Gamma`$ is the first Grigorchuk group, $`X`$ is the orbit of a ray, $`V`$ is the additive group of the field with $`p^2`$ elements, and $`F`$ is the semidirect product of $`V`$ with the multiplicative group of that field.
 
 ## What Lean checks
 

@@ -12,7 +12,7 @@
 
 From the paper (theorem and section numbers are those of the paper):
 
-Theorem 1 has been checked in Lean 4 with Mathlib. The formal statement concerns the specific group $E=[F,F]/[F,R]$ of Section 3 for the group $Q$ of Section 2. It asserts that $E$ is finitely generated, that $[E,E]=E$, that $E$ has intermediate growth, and that $H_2(E;\mathbb Z)=0$. It has no hypotheses. In particular, the formal proof includes the growth bounds for $\mathcal G$ that it needs. The proof uses only the axioms `propext`, `Classical.choice` and `Quot.sound`. Theorem 2 in its general form and the remarks above have not been formalized. The files are available at <https://coldharvest.io/run/115>.
+Theorem 1 has been checked in Lean 4 with Mathlib. The formal statement concerns the specific group $`E=[F,F]/[F,R]`$ of Section 3 for the group $`Q`$ of Section 2. It asserts that $`E`$ is finitely generated, that $`[E,E]=E`$, that $`E`$ has intermediate growth, and that $`H_2(E;\mathbb Z)=0`$. It has no hypotheses. In particular, the formal proof includes the growth bounds for $`\mathcal G`$ that it needs. The proof uses only the axioms `propext`, `Classical.choice` and `Quot.sound`. Theorem 2 in its general form and the remarks above have not been formalized. The files are available at <https://coldharvest.io/run/115>.
 
 To check it yourself, run these commands in this folder:
 

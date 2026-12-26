@@ -1,8 +1,8 @@
 # Kourovka Notebook 21.47: A finitely presented group isomorphic to its direct product with a nontrivial group
 
-**Problem.** (Well-known problem). Does there exist a finitely presented group $G$ such that $G \cong G \times H$ for some non-trivial group $H$?
+**Problem.** (Well-known problem). Does there exist a finitely presented group $`G`$ such that $`G \cong G \times H`$ for some non-trivial group $`H`$?
 
- The first finitely generated example was constructed in (J. M. Tyrer Jones, *J. Austral. Math. Soc.*, {\bf 17} (1974), 174–196). A finitely presented group that surjects onto its own direct square was constructed in (G. Baumslag, C. F. Miller, III, *Bull. London Math. Soc.*, {\bf 20}, no. 3 (1988), 239–244).
+ The first finitely generated example was constructed in (J. M. Tyrer Jones, *J. Austral. Math. Soc.*, **17** (1974), 174–196). A finitely presented group that surjects onto its own direct square was constructed in (G. Baumslag, C. F. Miller, III, *Bull. London Math. Soc.*, **20**, no. 3 (1988), 239–244).
 
 **Answer.** Yes.
 

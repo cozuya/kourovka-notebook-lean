@@ -1,8 +1,8 @@
 # Kourovka Notebook 10.35: A finitely generated torsion-free linear group that is not residually a torsion-free linear group over the algebraic numbers
 
-**Problem.** Is it true that every finitely generated torsion-free subgroup of $GL_n(\mathbb{C})$ is residually in the class of torsion-free subgroups of $GL_n(\overline{\mathbb{Q}})$?
+**Problem.** Is it true that every finitely generated torsion-free subgroup of $`GL_n(\mathbb{C})`$ is residually in the class of torsion-free subgroups of $`GL_n(\overline{\mathbb{Q}})`$?
 
-**Answer.** No. There is a finitely generated torsion-free subgroup $\Gamma$ of $\mathrm{GL}_8(\mathbb C)$ with a nontrivial central element that lies in the kernel of every homomorphism from $\Gamma$ to $\mathrm{GL}_d(\overline{\mathbb Q})$ with torsion-free image, for every $d\ge1$.
+**Answer.** No. There is a finitely generated torsion-free subgroup $`\Gamma`$ of $`\mathrm{GL}_8(\mathbb C)`$ with a nontrivial central element that lies in the kernel of every homomorphism from $`\Gamma`$ to $`\mathrm{GL}_d(\overline{\mathbb Q})`$ with torsion-free image, for every $`d\ge1`$.
 
 ## What Lean checks
 
@@ -19,7 +19,7 @@ lake build
 
 ## Earlier work
 
-**Earlier public answer:** O. Khrulev [[1]](#references), with a group of $4\times4$ matrices. The matrices in our run are $8\times8$. Date of the earlier source: December 15, 2026.
+**Earlier public answer:** O. Khrulev [[1]](#references), with a group of $`4\times4`$ matrices. The matrices in our run are $`8\times8`$. Date of the earlier source: December 15, 2026.
 
 ## Sources
 

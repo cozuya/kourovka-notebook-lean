@@ -1,6 +1,6 @@
 # Kourovka Notebook 7.45: A finitely presented group with the quasi-identities of all finite groups
 
-**Problem.** Does the $Q$-theory of the class of all finite groups (in the sense of 2.40) coincide with the $Q$-theory of a single finitely presented group? (Posed by D. M. Smirnov.)
+**Problem.** Does the $`Q`$-theory of the class of all finite groups (in the sense of 2.40) coincide with the $`Q`$-theory of a single finitely presented group? (Posed by D. M. Smirnov.)
 
 **Answer.** We construct a finitely presented residually finite group containing a copy of every finite group. Its quasi-identities are exactly those valid in all finite groups. This gives an affirmative answer to Problem 7.45 of the Kourovka Notebook, posed by D. M. Smirnov. The answer has been checked in Lean 4. The proofs were found by AI systems.
 
@@ -12,9 +12,9 @@
 
 From the paper (theorem and section numbers are those of the paper):
 
-Theorem 1 and the answer to Problem 7.45 have been checked in Lean 4 (version 4.35.0) with Mathlib (commit `56a00585`). The formal statement has no hypotheses. It specifies the group $G$ of Section 2 with its actions. It asserts that $G$ is finitely presented and residually finite, that every finite group embeds in $G$, and that a quasi-identity is valid in $G$ if and only if it is valid in all finite groups. The proof uses only the axioms `propext`, `Classical.choice` and `Quot.sound`.
+Theorem 1 and the answer to Problem 7.45 have been checked in Lean 4 (version 4.35.0) with Mathlib (commit `56a00585`). The formal statement has no hypotheses. It specifies the group $`G`$ of Section 2 with its actions. It asserts that $`G`$ is finitely presented and residually finite, that every finite group embeds in $`G`$, and that a quasi-identity is valid in $`G`$ if and only if it is valid in all finite groups. The proof uses only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
-The formal proof follows the same plan but differs in several steps. It does not assume the cited results on matrix rings and $K_2$. Instead it proves by elimination on matrices over finite fields of characteristic two that the Steinberg relations suffice. It proves residual finiteness by mapping $R$ to finite fields. It proves finite presentability by a criterion that does not produce explicit relations. Thus the presentations in Lemma 5 and Proposition 6 have not been formalized, and neither has the explicit matrix factor in Lemma 3. The files are available at <https://coldharvest.io/run/170>.
+The formal proof follows the same plan but differs in several steps. It does not assume the cited results on matrix rings and $`K_2`$. Instead it proves by elimination on matrices over finite fields of characteristic two that the Steinberg relations suffice. It proves residual finiteness by mapping $`R`$ to finite fields. It proves finite presentability by a criterion that does not produce explicit relations. Thus the presentations in Lemma 5 and Proposition 6 have not been formalized, and neither has the explicit matrix factor in Lemma 3. The files are available at <https://coldharvest.io/run/170>.
 
 To check it yourself, run these commands in this folder:
 

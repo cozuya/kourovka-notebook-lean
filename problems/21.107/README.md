@@ -1,6 +1,6 @@
 # Kourovka Notebook 21.107: A countable group with a partition into countably many dense subsets and no expansive sequence
 
-**Problem.** A sequence $\lbrace F_n\rbrace$ of pairwise disjoint finite subsets of a topological group is called *expansive* if for every open subset $U$ there is a number $m$ such that $F_n\cap U\ne \varnothing$ for all $n>m$. Suppose that a countable group $G$ can be partitioned into countably many dense subsets. Is it true that in $G$ there exists an expansive sequence? Cf. 15.80.
+**Problem.** A sequence $`\lbrace F_n\rbrace`$ of pairwise disjoint finite subsets of a topological group is called *expansive* if for every open subset $`U`$ there is a number $`m`$ such that $`F_n\cap U\ne \varnothing`$ for all $`n>m`$. Suppose that a countable group $`G`$ can be partitioned into countably many dense subsets. Is it true that in $`G`$ there exists an expansive sequence? Cf. 15.80.
 
 **Answer.** No, if expansiveness is tested on nonempty open sets.
 

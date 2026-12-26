@@ -1,14 +1,14 @@
 # Kourovka Notebook 20.26: Finite p-groups with few automorphisms, compared with powers of the Euler function
 
-**Problem.** Let $\phi$ be the Euler totient function. Does there exist a constant $a > 0$ such that $|\mathrm{Aut}(G)| \geq \phi (|G|)^a$
+**Problem.** Let $`\phi`$ be the Euler totient function. Does there exist a constant $`a > 0`$ such that $`|\mathrm{Aut}(G)| \geq \phi (|G|)^a`$
 
- a) for every finite group $G$?
+ a) for every finite group $`G`$?
 
- b) for every finite nilpotent group $G$?
+ b) for every finite nilpotent group $`G`$?
 
- If such a constant $a$ exists, then $a\le \frac{40}{41}$ (J. González-Sánchez, A. Jaikin-Zapirain, *Forum Math. Sigma*, {\bf 3}, Article ID e7, 11 p., electronic only (2015)). Also cf. Archive 12.77.
+ If such a constant $`a`$ exists, then $`a\le \frac{40}{41}`$ (J. González-Sánchez, A. Jaikin-Zapirain, *Forum Math. Sigma*, **3**, Article ID e7, 11 p., electronic only (2015)). Also cf. Archive 12.77.
 
-**Answer.** (a) No. (b) No. For every $a>0$ there is a finite $p$-group $G$ with $|\mathrm{Aut}(G)|<\phi(|G|)^a$.
+**Answer.** (a) No. (b) No. For every $`a>0`$ there is a finite $`p`$-group $`G`$ with $`|\mathrm{Aut}(G)|<\phi(|G|)^a`$.
 
 ## What Lean checks
 
@@ -38,5 +38,5 @@ AI systems found the mathematics and wrote the Lean proof. Chris Ozols built Col
 
 ## References
 
-1. Y. Gan, B. Omirov and J. Ruan, *Lie algebras with only inner derivations and applications to finite $p$-groups*, [arXiv:2605.04602v2](https://arxiv.org/abs/2605.04602v2), 2026.
-2. D. Tuzzolo, *Finite $p$-groups with arbitrarily few automorphisms*, J. Algebra **717** (2027), 94–111, [doi:10.1016/j.jalgebra.2026.12.003](https://doi.org/10.1016/j.jalgebra.2026.12.003).
+1. Y. Gan, B. Omirov and J. Ruan, “Lie algebras with only inner derivations and applications to finite $`p`$-groups”, [arXiv:2605.04602v2](https://arxiv.org/abs/2605.04602v2), 2026.
+2. D. Tuzzolo, “Finite $`p`$-groups with arbitrarily few automorphisms”, J. Algebra **717** (2027), 94–111, [doi:10.1016/j.jalgebra.2026.12.003](https://doi.org/10.1016/j.jalgebra.2026.12.003).

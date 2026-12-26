@@ -1,6 +1,6 @@
 # Kourovka Notebook 16.14: Finite 2-groups with central involutions: the rank of G/G² is at most twice the rank of the center
 
-**Problem.** Let $G$ be a finite $2$-group such that $\Omega_1(G)\leq Z(G)$. Is it true that the rank of $G/G^2$ is at most double the rank of $Z(G)$?
+**Problem.** Let $`G`$ be a finite $`2`$-group such that $`\Omega_1(G)\leq Z(G)`$. Is it true that the rank of $`G/G^2`$ is at most double the rank of $`Z(G)`$?
 
 **Answer.** Yes. Direct powers of the quaternion group of order 8 show that the factor two is best possible.
 
@@ -34,5 +34,5 @@ AI systems found the mathematics and wrote the Lean proof. Chris Ozols built Col
 
 1. A. R. MacWilliams, *On 2-groups with no normal abelian subgroups of rank 3, and their occurrence as Sylow 2-subgroups of finite simple groups*, Trans. Amer. Math. Soc. **150** (1970), no. 2, 345–408.
 2. Codex gpt-6-astra, M. Kinyon and J. Urban, *Results on problems from the Kourovka Notebook*, version 4, September 19, 2026, [kourovkanotebookorg.wordpress.com](https://kourovkanotebookorg.wordpress.com/wp-content/uploads/2026/09/kourovka-mathematics.pdf).
-3. B. Sambale, *Exponent and $p$-rank of finite $p$-groups and applications*, Arch. Math. (Basel) **103** (2014), 11–20.
+3. B. Sambale, “Exponent and $`p`$-rank of finite $`p`$-groups and applications”, Arch. Math. (Basel) **103** (2014), 11–20.
 4. B. Yılmaz, *On Problem 16.14 of the Kourovka Notebook*, 2026, <https://zenodo.org/records/25579490>.
