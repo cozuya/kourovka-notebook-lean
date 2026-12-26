@@ -1,0 +1,15 @@
+name = "coldharvestVerification"
+version = "0.1.0"
+defaultTargets = ["Verification"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Verification"
+globs = ["BasicLower","Batch","Budget","Center","Chart","Chernoff","Colors","Compare","CosetTest","CountGood","Cuts","Cyclic","Edges","Encode","Kourovka1256","Lamps","Loop","Lower","Marked","Mass","Normalize","Oracles","Parts","Passage","PowerLower","Rank","Rates","Raw","Recognize","Regular","Repair","Rigidity","Score","Search","Semi","Shade","Shuffle","Simulate","Stars","Swing","TailEstimate","Tree","Turns","Variation","Verification"]
